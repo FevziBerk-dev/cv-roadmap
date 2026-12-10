@@ -1,0 +1,17 @@
+[
+  {
+    "day": "Day 1",
+    "topic": "Comprehensions & modules",
+    "hours": 2.0
+  },
+  {
+    "day": "Day 2",
+    "topic": "Text file I/O",
+    "hours": 2.0
+  },
+  {
+    "day": "Day 3",
+    "topic": "CSV and JSON files",
+    "hours": 2.5
+  }
+]
